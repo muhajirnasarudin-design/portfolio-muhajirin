@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portofolio & CV Profesional Muhajirin">
+<title>Muhajirin | Portfolio & CV</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+<ul>
+    <li><a href="#about">Tentang</a></li>
+    <li><a href="#experience">Pengalaman</a></li>
+    <li><a href="#skills">Skill</a></li>
+    <li><a href="#projects">Project</a></li>
+    <li><a href="#cv">CV</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <img src="IMG_20230404_085945_349.jpg" alt="Foto Muhajirin" class="profile-pic">
+    <h1>Muhajirin</h1>
+    <p class="subtitle">Web Developer • IT Support • MRI</p>
+
+    <a href="#cv" class="btn primary">Lihat CV</a>
+    <a href="https://github.com/muhajirnasarudin-design" target="_blank" class="btn secondary">GitHub</a>
+    <a href="https://www.instagram.com/mjr01nasarudin?igsh=d3hlYnhkdDAybnUx" target="_blank" class="btn secondary">Instagram</a>
+    <a href="https://www.facebook.com/share/1G1aMAJZYi/" target="_blank" class="btn secondary">Facebook</a>
+    <a href="mailto:muhajirinrt@gmail.com" class="btn secondary">Email</a>
+</header>
+
+<div class="container">
+
+<!-- ABOUT -->
+<section id="about" class="section">
+<h2>Tentang Saya</h2>
+<p>
+Saya memiliki minat besar di bidang teknologi informasi, khususnya pengembangan web dan sistem informasi.
+Terbiasa menggunakan HTML, CSS, PHP, serta database.
+Disiplin, teliti, dan bertanggung jawab di lingkungan industri.
+</p>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+<h2>Pengalaman Kerja</h2>
+<strong>MRI</strong><br>
+CJ Feed Serang, Indonesia • <b>Saat Ini</b>
+<ul>
+    <li>Menjalankan kegiatan operasional sesuai SOP</li>
+    <li>Monitoring proses kerja industri</li>
+    <li>Menjaga kedisiplinan dan ketepatan kerja</li>
+</ul>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+<h2>Keahlian</h2>
+<div class="skill"><span>HTML</span><div class="bar"><div class="fill" data-width="90%"></div></div></div>
+<div class="skill"><span>CSS</span><div class="bar"><div class="fill" data-width="85%"></div></div></div>
+<div class="skill"><span>PHP</span><div class="bar"><div class="fill" data-width="80%"></div></div></div>
+<div class="skill"><span>MySQL / SQL Server</span><div class="bar"><div class="fill" data-width="75%"></div></div></div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+<h2>Project</h2>
+<ul>
+    <li>Sistem Informasi Perusahaan (PHP & MySQL)</li>
+    <li>Aplikasi CRUD PHP & SQL Server</li>
+    <li>Website Portofolio Pribadi</li>
+</ul>
+</section>
+
+<!-- CV -->
+<section id="cv" class="section">
+<h2>Curriculum Vitae</h2>
+<p><b>Nama:</b> Muhajirin</p>
+<p><b>Domisili:</b> Jakarta, Indonesia</p>
+<p><b>Email:</b> muhajirinrt@gmail.com</p>
+
+<h3>Keahlian Utama</h3>
+<ul>
+    <li>Web Development</li>
+    <li>IT Support</li>
+    <li>Database Management</li>
+</ul>
+
+<h3>Pendidikan</h3>
+<p>Mahasiswa Teknik Informatika, Universitas Pamulang (Unpam) — Semester 5</p>
+
+<a href="hitam dan putih modern cv resume riwayat hidup_20251217_171231_0000.pdf" class="btn primary">Download CV PDF</a>
+</section>
+
+</div>
+
+<footer>
+© 2025 Muhajirin — Portfolio & CV
+<div class="social">
+    <a href="https://www.instagram.com/mjr01nasarudin?igsh=d3hlYnhkdDAybnUx" target="_blank">Instagram</a> |
+    <a href="https://www.facebook.com/share/1G1aMAJZYi/" target="_blank">Facebook</a> |
+    <a href="mailto:muhajirinrt@gmail.com">Email</a>
+</div>
+</footer>
+
+<script>
+// Smooth Scroll
+document.querySelectorAll('a[href^="#"]').forEach(link=>{
+    link.addEventListener('click',e=>{
+        e.preventDefault();
+        document.querySelector(link.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+    });
+});
+
+// Skill Animation
+const skills=document.querySelectorAll('.fill');
+window.addEventListener('scroll',()=>{
+    skills.forEach(skill=>{
+        const pos=skill.getBoundingClientRect().top;
+        if(pos<window.innerHeight-50){skill.style.width=skill.dataset.width;}
+    });
+});
+</script>
+
+</body>
+</html>
